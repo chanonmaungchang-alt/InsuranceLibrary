@@ -1,0 +1,54 @@
+/* ==========================================================================
+   CI Branding Design Tokens · ลองไซซ์ดิ × สำนักงาน คปภ.
+   ========================================================================== */
+
+:root {
+  /* Core 6 CI Brand Colors */
+  --oic-blue: #124D81;
+  --oic-blue-dark: #0D3A63;
+  --oic-blue-soft: #E8F0F7;
+
+  --oic-cream: #FFFDE6;
+  --oic-cream-deep: #F6F1CE;
+
+  --oic-coral: #EF8160;
+  --oic-coral-hover: #E06E4C;
+  --oic-coral-soft: #FDECE6;
+
+  --oic-red: #991B1F;
+  --oic-red-soft: #FBEAEA;
+
+  --oic-slate: #5E7B9B;
+  --oic-slate-soft: #EEF3F7;
+
+  --oic-plum: #48143D;
+  --oic-plum-soft: #F4EBF2;
+
+  /* Neutrals & Surfaces */
+  --surface-white: #FFFFFF;
+  --surface-muted: #F9F8F0;
+  --text-primary: #142B44;
+  --text-secondary: #48627C;
+  --text-muted: #6C8299;
+  --border-subtle: rgba(18, 77, 129, 0.14);
+  --border-strong: rgba(18, 77, 129, 0.28);
+
+  /* Typography */
+  --font-heading: 'Prompt', system-ui, -apple-system, sans-serif;
+  --font-body: 'IBM Plex Sans Thai Looped', 'Prompt', system-ui, sans-serif;
+
+  /* Radius */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(18, 77, 129, 0.06);
+  --shadow-md: 0 8px 24px rgba(18, 77, 129, 0.10);
+  --shadow-lg: 0 18px 44px rgba(18, 77, 129, 0.16);
+
+  /* Layout */
+  --container-max: 1220px;
+  --header-height: 74px;
+}

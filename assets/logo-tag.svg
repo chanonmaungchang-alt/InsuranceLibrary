@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 128" fill="none" role="img" aria-label="โลโก้ป้ายราคาลองไซซ์ดิ">
+  <!-- Back coral tag -->
+  <rect x="34" y="28" width="70" height="84" rx="12" transform="rotate(10 69 70)" fill="#EF8160"/>
+  <!-- Front OIC blue tag -->
+  <path d="M22 36C22 29.3726 27.3726 24 34 24H78C84.6274 24 90 29.3726 90 36V104C90 109.5 85.8 114.2 80.3 114.9L56 118L31.7 114.9C26.2 114.2 22 109.5 22 104V36Z" transform="rotate(-7 56 71)" fill="#124D81"/>
+  <!-- Hanging string -->
+  <path d="M51 34C50 18 54 9 63 4" stroke="#124D81" stroke-width="5" stroke-linecap="round"/>
+  <!-- Tag hole -->
+  <circle cx="51" cy="36" r="5.5" fill="#EF8160"/>
+  <!-- Stylized Thai 'ล' letter in cream -->
+  <g transform="rotate(-7 56 71)">
+    <path d="M35 55L71 48L74 96L61 98L59 63C54 64 46 68 43 75C40 82 44 90 52 90C57 90 60 86 60 81C60 76 56 73 51 74C49 74.5 47.5 76 47 78L40 74C42 67 48 62 56 61L59 60.5L59 57L36 62L35 55Z" fill="#FFFDE6"/>
+    <circle cx="51" cy="82" r="4.5" fill="#124D81"/>
+  </g>
+</svg>

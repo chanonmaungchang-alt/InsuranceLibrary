@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" fill="none" role="img" aria-label="มาสคอตแชทบอทลองไซซ์ดิ">
+  <!-- Price-tag antenna -->
+  <path d="M60 32V18" stroke="#EF8160" stroke-width="4" stroke-linecap="round"/>
+  <g transform="rotate(-12 60 14)">
+    <rect x="51" y="4" width="18" height="14" rx="4" fill="#EF8160"/>
+    <circle cx="60" cy="11" r="2.3" fill="#FFFDE6"/>
+  </g>
+  <!-- Ears -->
+  <rect x="16" y="47" width="9" height="18" rx="4.5" fill="#124D81"/>
+  <rect x="95" y="47" width="9" height="18" rx="4.5" fill="#124D81"/>
+  <!-- Head (Coral body) -->
+  <rect x="24" y="30" width="72" height="50" rx="22" fill="#EF8160"/>
+  <!-- Face screen (OIC Blue) -->
+  <rect x="33" y="39" width="54" height="32" rx="14" fill="#124D81"/>
+  <!-- Eyes (Cream) -->
+  <circle cx="48" cy="53" r="4.8" fill="#FFFDE6"/>
+  <circle cx="72" cy="53" r="4.8" fill="#FFFDE6"/>
+  <!-- Friendly smile (Cream) -->
+  <path d="M53 62C55.5 65.5 64.5 65.5 67 62" stroke="#FFFDE6" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Arms -->
+  <rect x="18" y="85" width="12" height="24" rx="6" transform="rotate(14 24 97)" fill="#EF8160"/>
+  <rect x="90" y="85" width="12" height="24" rx="6" transform="rotate(-14 96 97)" fill="#EF8160"/>
+  <!-- Body -->
+  <rect x="34" y="82" width="52" height="34" rx="15" fill="#EF8160"/>
+  <!-- Chest emblem -->
+  <rect x="47" y="92" width="26" height="14" rx="7" fill="#FFFDE6" fill-opacity="0.35"/>
+  <circle cx="55" cy="99" r="3" fill="#FFFDE6"/>
+  <circle cx="65" cy="99" r="3" fill="#124D81"/>
+  <!-- Feet -->
+  <rect x="42" y="112" width="12" height="14" rx="6" fill="#EF8160"/>
+  <rect x="66" y="112" width="12" height="14" rx="6" fill="#EF8160"/>
+</svg>

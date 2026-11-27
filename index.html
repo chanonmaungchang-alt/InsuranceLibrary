@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ลองไซซ์ดิ · InsuranceLibrary | คลังข้อมูลประกันภัยและเอกสารอ้างอิง คปภ.</title>
+  <meta name="description" content="คลังข้อมูลประกันภัย 5 หมวดหมู่หลัก ทำเนียบบริษัทประกันในประเทศไทย เปรียบเทียบแผนประกัน และเอกสารอ้างอิง คปภ. ตัวจริง">
+
+  <!-- Google Fonts ตาม CI Branding: Prompt + IBM Plex Sans Thai Looped -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600;700&family=Prompt:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ======================== Header ======================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link">
+        <div class="brand-logo-wrap">
+          <img src="assets/logo-tag.svg" alt="โลโก้ลองไซซ์ดิ">
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ลองไซซ์ดิ <span>· InsuranceLibrary</span></span>
+          <span class="brand-sub">คลังความรู้ประกันภัยและเอกสารอ้างอิง</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="เมนูหลัก">
+        <a href="#library-section" class="nav-link active">คลังกรมธรรม์</a>
+        <a href="#companies-section" class="nav-link">บริษัทประกัน (58)</a>
+        <a href="#compare-section" class="nav-link">
+          เปรียบเทียบแผน
+          <span class="nav-badge" id="nav-compare-count">0</span>
+        </a>
+        <a href="#kb-section" class="nav-link">คลังไฟล์ คปภ.</a>
+      </nav>
+
+      <div class="oic-credit-pill" title="จัดโดย สำนักงาน คปภ.">
+        <span class="credit-prefix">จัดโดย</span>
+        <span class="oic-diamond" aria-hidden="true"></span>
+        <span>คปภ.</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ======================== Hero ======================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker">
+            <span class="sparkle">✦</span>
+            <span>คลังเอกสารอ้างอิง คปภ. · ไม่ขายประกัน · อ้างอิงข้อมูลจริง</span>
+          </div>
+          <h1 class="hero-title">
+            เช็กเงื่อนไขประกันให้ชัวร์<br>
+            ก่อนตัดสินใจที่ <span class="accent">ลองไซซ์ดิ</span>
+          </h1>
+          <p class="hero-desc">
+            รวบรวมข้อมูลประกันสุขภาพ ประกันชีวิต ประกันรถยนต์ โรคร้ายแรง และอุบัติเหตุ
+            พร้อมทำเนียบบริษัทประกันทั้งหมดในไทย ตารางความคุ้มครอง ข้อยกเว้นสำคัญ และเอกสารต้นฉบับ คปภ.
+          </p>
+
+          <form class="hero-search" id="hero-search-form" role="search">
+            <label for="hero-search-input" class="sr-only">ค้นหาแผนประกัน โรค หรือความคุ้มครอง</label>
+            <input
+              type="search"
+              id="hero-search-input"
+              placeholder="ค้นหาชื่อแผน, โรค, ความคุ้มครอง เช่น มะเร็ง, OPD, น้ำท่วม, Copayment..."
+              autocomplete="off"
+            >
+            <button type="submit" class="btn-primary">ค้นหาเลย →</button>
+          </form>
+
+          <div class="quick-tags">
+            <span class="quick-tags-label">คำค้นยอดนิยม:</span>
+            <button type="button" class="quick-chip" data-quick-search="เหมาจ่าย">เหมาจ่าย</button>
+            <button type="button" class="quick-chip" data-quick-search="OPD">OPD</button>
+            <button type="button" class="quick-chip" data-quick-search="น้ำท่วม">น้ำท่วม</button>
+            <button type="button" class="quick-chip" data-quick-search="มะเร็ง">มะเร็ง</button>
+            <button type="button" class="quick-chip" data-quick-search="ลดหย่อนภาษี">ลดหย่อนภาษี</button>
+            <button type="button" class="quick-chip" data-quick-search="มอเตอร์ไซค์">มอเตอร์ไซค์</button>
+          </div>
+        </div>
+
+        <aside class="hero-mascot-card">
+          <div class="mascot-top">
+            <img src="assets/mascot-bot.svg" alt="มาสคอตลองไซซ์ดิ" class="mascot-avatar">
+            <div>
+              <h2>คลังข้อมูลประกันครบจบในที่เดียว</h2>
+              <p>เช็กจุดเด่นบริษัทประกันในไทย เปรียบเทียบแผน และเปิดอ่านไฟล์ PDF มาตรฐาน คปภ. ได้ทันที</p>
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">58</span>
+              <span class="stat-label">บริษัทในไทย</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">5</span>
+              <span class="stat-label">หมวดประกัน</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">อ้างอิง คปภ.</span>
+            </div>
+          </div>
+
+          <a href="#companies-section" class="btn-primary" style="width:100%;">ดูทำเนียบบริษัทประกันในไทย →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================== Library & Filter ======================== -->
+    <section class="section-block" id="library-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">คลังข้อมูลแผนประกันภัย</h2>
+            <p class="section-sub">กรองตามหมวดหมู่ ค้นหาความคุ้มครอง หรือเลือก 2–3 แผนเพื่อเปรียบเทียบข้างกัน</p>
+          </div>
+        </div>
+
+        <div class="filter-panel">
+          <div class="category-tabs" id="category-tabs" role="tablist" aria-label="หมวดหมู่ประกันภัย"></div>
+
+          <div class="filter-controls">
+            <div class="filter-selects">
+              <select id="company-filter" class="filter-select" aria-label="กรองตามบริษัท"></select>
+              <select id="sort-select" class="filter-select" aria-label="เรียงลำดับ">
+                <option value="updated-desc">เรียงตาม: อัปเดตล่าสุด</option>
+                <option value="name-asc">เรียงตาม: ชื่อแผน (ก-ฮ)</option>
+              </select>
+            </div>
+            <div class="result-count" id="result-count">กำลังโหลดข้อมูล...</div>
+          </div>
+        </div>
+
+        <div class="policy-grid" id="policy-grid"></div>
+      </div>
+    </section>
+
+    <!-- ======================== Companies Directory ======================== -->
+    <section class="section-block companies-section" id="companies-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">ทำเนียบบริษัทประกันภัยในประเทศไทย</h2>
+            <p class="section-sub">รวมบริษัทประกันชีวิตและประกันวินาศภัยภายใต้การกำกับดูแลของ คปภ. พร้อมโลโก้และจุดเด่นของแต่ละบริษัท</p>
+          </div>
+          <a href="https://smart.oic.or.th/EService/smartsearch/company.php" target="_blank" rel="noopener noreferrer" class="btn-outline" style="font-size:0.8rem; padding:7px 12px;">
+            เช็กสถานะใบอนุญาต คปภ. ↗
+          </a>
+        </div>
+
+        <div class="filter-panel">
+          <div class="company-search-bar">
+            <label for="company-search-input" class="sr-only">ค้นหาบริษัทประกันภัย</label>
+            <input
+              type="search"
+              id="company-search-input"
+              placeholder="ค้นหาชื่อบริษัท หรือจุดเด่น เช่น วิริยะ, AIA, เมืองไทย, รถไฟฟ้า, เดินทาง..."
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="category-tabs" id="company-filter-tabs" role="tablist" aria-label="กรองบริษัทประกันภัย"></div>
+
+          <div class="result-count" id="companies-count">กำลังโหลดรายชื่อบริษัท...</div>
+        </div>
+
+        <div class="companies-grid" id="companies-grid"></div>
+        <div class="companies-more-wrap" id="companies-more-wrap"></div>
+      </div>
+    </section>
+
+    <!-- ======================== Compare Section ======================== -->
+    <section class="section-block compare-section" id="compare-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">เปรียบเทียบแผนประกัน (สูงสุด 3 แผน)</h2>
+            <p class="section-sub">เทียบวงเงินความคุ้มครอง ระยะเวลารอคอย ข้อยกเว้นสำคัญ และเอกสารต้นฉบับ คปภ. แบบเคียงข้าง</p>
+          </div>
+        </div>
+
+        <div id="compare-container"></div>
+      </div>
+    </section>
+
+    <!-- ======================== Knowledge Base Files ======================== -->
+    <section class="section-block" id="kb-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">คลังเอกสารต้นฉบับ (Knowledge Base)</h2>
+            <p class="section-sub">ไฟล์โครงสร้าง Markdown ในโฟลเดอร์ <code>knowledge-base/</code> พร้อมรองรับการเพิ่มไฟล์ PDF ของ คปภ. ในเฟส 2</p>
+          </div>
+        </div>
+
+        <div class="kb-grid" id="kb-files-grid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================== Footer ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ลองไซซ์ดิ · InsuranceLibrary</strong> — จัดโดย สำนักงาน คปภ. (ต้นแบบเฟส 1)<br>
+        <span style="opacity:0.78;">ข้อมูลแผนประกันในเฟส 1 เป็นโครงสร้างตัวอย่างตามมาตรฐาน คปภ. สามารถนำไฟล์ PDF/Markdown จริงมาแทนที่ในโฟลเดอร์ <code>knowledge-base/</code> ได้ทันที</span>
+      </div>
+      <div>
+        <span>ไม่ขายประกัน · อ้างอิงเอกสารจริง · oic.or.th</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== Policy Detail Modal ======================== -->
+  <div class="modal-backdrop" id="policy-modal" role="dialog" aria-modal="true" aria-labelledby="modal-policy-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="modal-policy-title" style="margin:0 0 4px; font-size:1.18rem;">รายละเอียดแผนประกัน</h3>
+          <div id="modal-policy-meta" style="font-size:0.82rem; opacity:0.88;"></div>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab-btn active" data-modal-tab="overview">ตารางความคุ้มครอง</button>
+        <button type="button" class="modal-tab-btn" data-modal-tab="exclusions">ข้อยกเว้นสำคัญ</button>
+        <button type="button" class="modal-tab-btn" data-modal-tab="doc">เอกสารต้นฉบับ คปภ.</button>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn-outline" id="modal-compare-toggle">+ เพิ่มเข้าตารางเปรียบเทียบ</button>
+        <button type="button" class="btn-secondary" id="modal-close-footer">ปิดหน้าต่าง</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== Floating Compare Bar ======================== -->
+  <div class="floating-compare-bar" id="floating-compare-bar" aria-live="polite">
+    <span id="floating-compare-text" style="font-weight:600; font-size:0.9rem;">เลือกเปรียบเทียบแล้ว 0/3 แผน</span>
+    <button type="button" class="btn-primary" id="go-compare-btn" style="padding:8px 14px; font-size:0.84rem;">ดูตารางเทียบ →</button>
+    <button type="button" class="compare-remove-btn" id="clear-compare-btn" style="margin-top:0;">ล้างทั้งหมด</button>
+  </div>
+
+  <!-- ======================== Mobile Bottom Tab Bar ======================== -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="เมนูหลักบนมือถือ">
+    <a href="#library-section" class="bottom-nav-item active" data-bottom-nav="library-section">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+      </svg>
+      <span>คลังแผน</span>
+    </a>
+    <a href="#companies-section" class="bottom-nav-item" data-bottom-nav="companies-section">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 21h18"/>
+        <path d="M5 21V7l8-4v18"/>
+        <path d="M19 21V11l-6-4"/>
+        <path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/>
+      </svg>
+      <span>บริษัท</span>
+    </a>
+    <a href="#compare-section" class="bottom-nav-item" data-bottom-nav="compare-section">
+      <div class="bottom-nav-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="18" rx="1.5"/>
+          <rect x="14" y="3" width="7" height="18" rx="1.5"/>
+        </svg>
+        <span class="bottom-nav-badge" id="mobile-compare-count">0</span>
+      </div>
+      <span>เทียบแผน</span>
+    </a>
+    <a href="#kb-section" class="bottom-nav-item" data-bottom-nav="kb-section">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+        <polyline points="14 2 14 8 20 8"/>
+        <line x1="16" y1="13" x2="8" y2="13"/>
+        <line x1="16" y1="17" x2="8" y2="17"/>
+      </svg>
+      <span>ไฟล์ คปภ.</span>
+    </a>
+  </nav>
+
+  <!-- Classic Script Loading (ใช้งานได้ทั้งเปิดไฟล์ index.html โดยตรงและผ่าน Web Server) -->
+  <script src="js/data/policies.js"></script>
+  <script src="js/data/companies.js"></script>
+  <script src="js/compare.js"></script>
+  <script src="js/companies.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
