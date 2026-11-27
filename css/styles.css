@@ -8,15 +8,26 @@
 
 html {
   scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
 }
 
 body {
   margin: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
   font-family: var(--font-body);
   background-color: var(--oic-cream);
   color: var(--text-primary);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+}
+
+main, section, header, footer {
+  max-width: 100%;
 }
 
 h1, h2, h3, h4, h5, button, input, select {
@@ -208,6 +219,11 @@ a {
   grid-template-columns: 1.45fr 0.85fr;
   gap: 28px;
   align-items: center;
+}
+
+.hero-grid > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .hero-kicker {
@@ -582,11 +598,13 @@ a {
 /* ---------- Policy Cards Grid ---------- */
 .policy-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
   gap: 20px;
 }
 
 .policy-card {
+  min-width: 0;
+  max-width: 100%;
   background: var(--surface-white);
   border-radius: var(--radius-lg);
   border: 1.5px solid var(--border-subtle);
@@ -747,11 +765,13 @@ a {
 
 .companies-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 16px;
 }
 
 .company-card {
+  min-width: 0;
+  max-width: 100%;
   background: var(--surface-white);
   border-radius: var(--radius-lg);
   border: 1.5px solid var(--border-subtle);
@@ -1143,11 +1163,13 @@ a {
 /* ---------- Knowledge Base File Repository Section ---------- */
 .kb-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
   gap: 14px;
 }
 
 .kb-file-card {
+  min-width: 0;
+  max-width: 100%;
   background: var(--surface-white);
   border: 1px solid var(--border-subtle);
   border-radius: 16px;
@@ -1481,7 +1503,19 @@ a {
     margin-bottom: 16px;
   }
 
+  /* Lock horizontal scroll strictly inside swipeable strips only */
+  .filter-panel,
+  .hero-mascot-card,
+  .compare-table-wrap,
+  .policy-metrics,
+  .policy-metrics > div {
+    min-width: 0;
+    max-width: 100%;
+  }
+
   .hero-search {
+    width: 100%;
+    max-width: 100%;
     flex-direction: row;
     padding: 5px;
     border-radius: 14px;
@@ -1489,11 +1523,14 @@ a {
   }
 
   .hero-search input {
+    min-width: 0;
+    width: 100%;
     font-size: 16px; /* Prevents iOS Safari zoom on focus */
     padding: 9px 10px;
   }
 
   .hero-search .btn-primary {
+    flex-shrink: 0;
     padding: 10px 14px;
     font-size: 0.86rem;
     white-space: nowrap;
@@ -1501,8 +1538,11 @@ a {
 
   /* Horizontal swipeable quick search chips */
   .quick-tags {
+    width: 100%;
+    max-width: 100%;
     flex-wrap: nowrap;
     overflow-x: auto;
+    overscroll-behavior-x: contain;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     padding-bottom: 4px;
@@ -1564,8 +1604,11 @@ a {
   }
 
   .category-tabs {
+    width: 100%;
+    max-width: 100%;
     flex-wrap: nowrap;
     overflow-x: auto;
+    overscroll-behavior-x: contain;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     padding-bottom: 2px;
@@ -1781,7 +1824,8 @@ a {
 
   .floating-compare-bar {
     bottom: calc(76px + env(safe-area-inset-bottom, 0px));
-    width: calc(100vw - 24px);
+    width: calc(100% - 24px);
+    max-width: calc(100% - 24px);
     padding: 10px 12px;
     gap: 8px;
     justify-content: space-between;
