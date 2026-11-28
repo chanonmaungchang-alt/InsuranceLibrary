@@ -23,19 +23,21 @@ window.InsuranceLib = window.InsuranceLib || {};
 
   function getFilteredCompanies() {
     const q = state.search.trim().toLowerCase();
-    return (ns.COMPANIES || []).filter((c) => {
-      if (state.filter === 'life' && c.type !== 'life') return false;
-      if (state.filter === 'nonlife' && c.type !== 'nonlife') return false;
-      if (state.filter === 'health' && c.focusGroup !== 'health') return false;
-      if (state.filter === 'motor' && c.focusGroup !== 'motor') return false;
-      if (state.filter === 'digital' && c.focusGroup !== 'digital') return false;
+    return (ns.COMPANIES || [])
+      .filter((c) => {
+        if (state.filter === 'life' && c.type !== 'life') return false;
+        if (state.filter === 'nonlife' && c.type !== 'nonlife') return false;
+        if (state.filter === 'health' && c.focusGroup !== 'health') return false;
+        if (state.filter === 'motor' && c.focusGroup !== 'motor') return false;
+        if (state.filter === 'digital' && c.focusGroup !== 'digital') return false;
 
-      if (q) {
-        const hay = `${c.nameTh} ${c.nameEn} ${c.shortCode} ${c.typeLabel} ${c.highlight} ${c.strengths.join(' ')}`.toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
-      return true;
-    });
+        if (q) {
+          const hay = `${c.nameTh} ${c.nameEn} ${c.shortCode} ${c.typeLabel} ${c.highlight} ${c.strengths.join(' ')}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => a.nameTh.localeCompare(b.nameTh, 'th'));
   }
 
   function renderFilterTabs() {
@@ -47,9 +49,9 @@ window.InsuranceLib = window.InsuranceLib || {};
       { id: 'all', label: 'ทั้งหมด', count: all.length },
       { id: 'life', label: 'ประกันชีวิต', count: all.filter((c) => c.type === 'life').length },
       { id: 'nonlife', label: 'ประกันวินาศภัย', count: all.filter((c) => c.type === 'nonlife').length },
-      { id: 'health', label: 'เด่นสุขภาพ', count: all.filter((c) => c.focusGroup === 'health').length },
-      { id: 'motor', label: 'เด่นรถยนต์/ทรัพย์สิน', count: all.filter((c) => c.focusGroup === 'motor').length },
-      { id: 'digital', label: 'เด่นออนไลน์/เดินทาง', count: all.filter((c) => c.focusGroup === 'digital').length }
+      { id: 'health', label: 'หมวดสุขภาพ', count: all.filter((c) => c.focusGroup === 'health').length },
+      { id: 'motor', label: 'หมวดรถยนต์/ทรัพย์สิน', count: all.filter((c) => c.focusGroup === 'motor').length },
+      { id: 'digital', label: 'หมวดออนไลน์/เดินทาง', count: all.filter((c) => c.focusGroup === 'digital').length }
     ];
 
     container.innerHTML = tabs
@@ -84,7 +86,7 @@ window.InsuranceLib = window.InsuranceLib || {};
     const visibleList = state.expanded || isSearching ? list : list.slice(0, PAGE_SIZE);
 
     if (countEl) {
-      countEl.textContent = `แสดง ${visibleList.length} จาก ${list.length} บริษัท (ทั้งหมด ${(ns.COMPANIES || []).length} บริษัทในไทย)`;
+      countEl.textContent = `เรียงตามตัวอักษร ก–ฮ · แสดง ${visibleList.length} จาก ${list.length} บริษัท (ทั้งหมด ${(ns.COMPANIES || []).length} บริษัทในไทย)`;
     }
 
     if (list.length === 0) {
@@ -124,7 +126,7 @@ window.InsuranceLib = window.InsuranceLib || {};
             </div>
 
             <div class="company-highlight-box">
-              <div class="company-highlight-label">จุดเด่นของบริษัท</div>
+              <div class="company-highlight-label">กลุ่มผลิตภัณฑ์และบริการหลัก</div>
               <p class="company-highlight-text">${escapeHtml(c.highlight)}</p>
             </div>
 
